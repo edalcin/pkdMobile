@@ -21,3 +21,6 @@ captures/
 
 # Env
 .env
+
+# graphify (grafo local, nao versionado)
+graphify-out/
